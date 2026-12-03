@@ -8,13 +8,13 @@
 
 **Empresas candidatas** 
 
-| # | Empresa | Tipo (organizativa) | Producto/servicio |
-|---|---|---|---|
-| 1 | Stats Perform (Opta) | Multinacional de datos deportivos | Datos y métricas de partidos, APIs |
-| 2 | Wyscout | Plataforma SaaS de scouting | Vídeo y estadísticas de jugadores/partidos |
-| 3 | Hudl | Plataforma de vídeo y análisis | Herramientas de análisis de vídeo para equipos |
-| 4 | StatsBomb | Proveedor de datos avanzados | Eventos y métricas avanzadas (xG, etc.) |
-| 5 | InStat | Plataforma de análisis de vídeo | Informes y vídeo de partidos |
+| Empresa | Tamaño | Forma | Ámbito | Servicio | Fuente y fecha | Estado |
+|---|---|---|---|---|---|---|
+| Stats Perform (Opta) | Multinacional | no lo dice | Internacional | Datos y métricas de partidos, APIs | https://www.statsperform.com/ (2026-12-03) | leído |
+| Wyscout | no lo dice | Producto de Hudl, Inc. | Internacional | Vídeo y estadísticas de jugadores/partidos | https://wyscout.com/ (2026-12-03) | leído |
+| Hudl | no lo dice | Hudl, Inc. | Internacional | Herramientas de análisis de vídeo para equipos | https://www.hudl.com/ (2026-12-03) | leído |
+| StatsBomb | no lo dice | Producto de Hudl, Inc. | Internacional | Eventos y métricas avanzadas (xG, etc.) | https://statsbomb.com/ (2026-12-03) | leído |
+| InStat | no lo dice | no lo dice | Internacional | Informes y vídeo de partidos | https://instatsport.com/ (2026-12-03) | leído |
 
 
 **Empresa tipo (proveedor de datos deportivos):** organigrama genérico.
@@ -53,7 +53,7 @@ graph TD
 | 2 | Integración de datos y estadísticas desde APIs y datasets | 00-documentoInicio 10 |
 | 3 | Tiempo y recursos para desarrollar y desplegar el proyecto | 00-documentoInicio 10 |
 
-**Oportunidades de negocio:** el sector de análisis deportivo crece con la demanda de datos por parte de clubes, medios y aficionados. **Pendiente:** añadir datos con fuente verificada (p. ej., tamaño del mercado de empresas de análisis deportivo). 
+**Oportunidades de negocio:** el sector de análisis deportivo crece con la demanda de datos por parte de clubes, medios y aficionados. El mercado global de analítica deportiva se valoró en 5,7 mil millones de USD en 2025 y se estima en 7,0 mil millones en 2026, con una previsión de 23,1 mil millones en 2033 (CAGR ( Compound Annual Growth Rate: tasa de crecimiento anual compuesta) del 18,5 %). Fuente: [Grand View Research, «Sports Analytics Market»](https://www.grandviewresearch.com/industry-analysis/sports-analytics-market) (consultado el 2026-12-03; estado: leído).
 
 ## 3. Tipo de proyecto elegido (CE 1e)
 

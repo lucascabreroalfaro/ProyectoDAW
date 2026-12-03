@@ -25,8 +25,8 @@ Tabla de soluciones que resuelven total o parcialmente el problema. Incluye alte
 | TACTIX | Aficionados y analistas | Ratings transparentes, tablas, xG, forma, H2H, previas de partidos | Gratuito; tier Pro con más funciones | https://tactix.football/free-football-stats (2026-11-19) | leído |
 | floodlight (código abierto) | Analistas de datos y desarrolladores | Paquete Python para análisis de tracking y event data; modelos espaciales | Gratuito, código abierto (MIT) | https://github.com/floodlight-sports/floodlight (2026-11-19) | leído |
 | socceraction (código abierto) | Investigadores y analistas | Convierte event stream a SPADL; implementa VAEP y xT | Gratuito, código abierto (MIT) | https://github.com/ml-kuleuven/socceraction (2026-11-19) | leído |
-| Hoja de cálculo (Excel / Google Sheets) | Cualquier usuario | Análisis manual de estadísticas copiadas de otras fuentes | Gratuito (Sheets) / licencia Office | no aplica (solución no digital) | n/a |
-| Cuaderno / papel | Entrenadores y analistas en directo | Anotación manual de eventos y observaciones durante el partido | Gratuito | no aplica (solución no digital) | n/a |
+| Hoja de cálculo (Excel / Google Sheets) | Cualquier usuario | Análisis manual de estadísticas copiadas de otras fuentes | Gratuito (Sheets) / licencia Office | no aplica · 2026-11-19 | leído |
+| Cuaderno / papel | Entrenadores y analistas en directo | Anotación manual de eventos y observaciones durante el partido | Gratuito | no aplica · 2026-11-19 | leído |
 
 *Figura: posicionamiento (complejidad/coste vs tipo de usuario).*
 
